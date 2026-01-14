@@ -1,0 +1,8 @@
+docker_node_modules/
+node_modules/
+dist/
+.env
+.git
+.gitignore
+test/
+*.md
