@@ -2,6 +2,12 @@
 
 A robust backend API system for managing vendor payments, purchase orders, and working capital tracking for MSMEs (Micro, Small, and Medium Enterprises).
 
+## 🚀 Live Demo
+
+- **API Base URL:** [`https://qisotnpe.onrender.com/`](https://qisotnpe.onrender.com/)
+- **Swagger Docs:** [`https://qisotnpe.onrender.com/api`](https://qisotnpe.onrender.com/api)
+- **Docker Image:** `klaksh29/asginment-api:latest`
+
 ## Tech Stack
 
 - **Framework**: NestJS with TypeScript
